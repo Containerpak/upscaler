@@ -4,7 +4,7 @@
   "name": "Upscaler",
   "description": "Upscale and enhance images with Real-ESRGAN and Vulkan.",
   "version": "1.6.5",
-  "image": "ghcr.io/containerpak/upscaler@sha256:1d33500ca07c64735b1fb272dd6413ceacfaed8c212aede17654879f0f14e1fb",
+  "image": "ghcr.io/containerpak/upscaler@sha256:31a69fc16c5bf30ab34bfe45251ea0a118bd1651d449b95dd969a099ab1c3586",
   "binaries": [
     "/usr/bin/upscaler"
   ],
